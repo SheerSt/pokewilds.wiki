@@ -21,3 +21,14 @@
 | `SAVANNA`                  | Content Cell  |
 | `VOLCANO`                  | Content Cell  |
 | `WOODED_LAKE`              | Content Cell  |
+| `WOODED_LAKE_WATER`        | Content Cell  |
+| `SNOW`                     | Content Cell  |
+| `DEEP_FOREST`              | Content Cell  |
+| `FOREST`                   | Content Cell  |
+| `OASIS`                    | Content Cell  |
+| `RUINS_INNER`              | Content Cell  |
+| `RUINS_OUTER`              | Content Cell  |
+| `MANSION`                  | Content Cell  |
+| `REGI_CAVE`                | Content Cell  |
+| `FOSSIL_LAB`               | Content Cell  |
+| `SAND_FISHING`             | Content Cell  |
