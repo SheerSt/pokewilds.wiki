@@ -17,7 +17,7 @@
 | `FAIRY_FOREST`             | (v0.9 - Visuals TBD) | (v0.9 - Spawns TBD)  |
 | `WOODED_LAKE`              | Forest containing tall 1x2 trees and lakes.  | Pidgey, Ledyba, Cutiefly, Hoothoot, Zubat, Paras, Scyther, Pinsir, Spinarak, Murkrow, Chingling, Pichu, Ekans, Oddish, Natu, Taillow, Ralts, Shroomish, Phanpy, Wooper, Yanma, Azurill, Exeggcute, Slowpoke, Poliwag, Farfetch'd, Makuhita  |
 | `WOODED_LAKE_WATER`        | Lakes in the wooded lake area.  | Magikarp, Surskit, Lotad, Wooper, Azurill, Goldeen, Buizel  |
-| `SAVANNA`                  | Area with yellowish grass and tall 1x2 grass patches.  | Onyta, Miltank, Tauros, Drowzee, Spearow, Girafarig, Aipom, Doduo, Sentret, Rattata, Yanma, Eevee, Shinx, Chansey, Scyther, Pinsir, Rhyhorn, Nidoran_M, Nidoran_F, Kangaskhan, Phanpy, Natu, Mankey, Mareep, Plusle, Minun  |
+| `SAVANNA`                  | Area with yellowish grass and tall 1x2 grass patches.  | Ponyta, Miltank, Tauros, Drowzee, Spearow, Girafarig, Aipom, Doduo, Sentret, Rattata, Yanma, Eevee, Shinx, Chansey, Scyther, Pinsir, Rhyhorn, Nidoran_M, Nidoran_F, Kangaskhan, Phanpy, Natu, Mankey, Mareep, Plusle, Minun  |
 | `MOUNTAIN`                 | Raised non-snowy terrain in the middle of the island.  | Rhydon, Rhyhorn, Onix, Machop, Machoke, Cubone, Phanpy, Skarmory, Whismur, Makuhita, Duraludon  |
 | `MOUNTAIN_WATER`           | Ponds in the Mountain area.  | Magikarp, Poliwag, Goldeen  |
 | `DESERT`                   | Large dry area. | Kangaskhan, Cubone, Numel, Camerupt, Drapion  |
@@ -35,4 +35,4 @@
 | `OCEAN_FISHING`            | Encounters while fishing in the Ocean.  | Tentacool, Magikarp, Corsola, Horsea, Qwilfish  |
 | `WOODED_LAKE_FISHING`      | Encounters while fishing in Lakes (Wooded Lake area).  | Magikarp, Poliwag, Goldeen, Dratini, Feebas, Corphish  |
 | `OASIS_POND`               | Encounters while fishing in Oasis pond.  | Poliwag, Goldeen, Feebas, Remoraid  |
-| `SAND_FISHING`             | Encounters while fishing in Desert sand pits.  | Trapinch, Trapinch, Sandile, Sandile, Gible  |
+| `SAND_FISHING`             | Encounters while fishing in Desert sand pits.  | Trapinch, Sandile, Gible  |
