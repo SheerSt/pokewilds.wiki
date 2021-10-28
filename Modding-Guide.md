@@ -15,6 +15,7 @@
 | `TIDAL_BEACH_PLATEAU`      | Content Cell  |
 | `FOREST`                   | Content Cell  |
 | `DEEP_FOREST`              | Content Cell  |
+| `FAIRY_FOREST`             | Content Cell  |
 | `WOODED_LAKE`              | Content Cell  |
 | `WOODED_LAKE_WATER`        | Content Cell  |
 | `SAVANNA`                  | Content Cell  |
@@ -30,5 +31,6 @@
 | `SNOW`                     | Content Cell  |
 | `VOLCANO`                  | Content Cell  |
 | `MANSION`                  | Content Cell  |
+| `RUINED_CITY`              | Content Cell  |
 | `REGI_CAVE`                | Content Cell  |
 | `FOSSIL_LAB`               | Content Cell  |
