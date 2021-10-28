@@ -28,7 +28,7 @@
 | `RUINS_INNER`              | Content Cell  |
 | `RUINS_OUTER`              | Content Cell  |
 | `GRAVEYARD`                | Content Cell  |
-| `SNOW`                     | Content Cell  |
+| `SNOW`                     | Snowy tundra near mountains and the volcano.  |
 | `VOLCANO`                  | Content Cell  |
 | `MANSION`                  | Content Cell  |
 | `RUINED_CITY`              | Content Cell  |
