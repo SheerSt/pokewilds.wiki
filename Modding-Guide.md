@@ -8,7 +8,7 @@
 | `OCEAN`                    | Water surrounding the island.  | Carvanha  |
 | `RIVER`                    | Rivers on the island.  | Magikarp, Poliwag, Goldeen, Remoraid  |
 | `BEACH`                    | Coastal area without tides.  | Squirtle, Krabby, Totodile, Shellder, Wooper, Staryu, Marill, Slowpoke, Psyduck, Wingull, Corphish  |
-| `TIDAL_BEACH`              | Coastal area with tides.  | Squirtle, Krabby, Totodile, Shellder, Wooper, Staryu, Marill, Slowpoke, Psyduck, Corphish, Octillery, Araichu, Aexeggutor, Sandygast, Pikipek  |
+| `TIDAL_BEACH`              | Coastal area with tides.  | Squirtle, Krabby, Totodile, Shellder, Wooper, Staryu, Marill, Slowpoke, Psyduck, Corphish, Octillery, Alolan Raichu, Alolan Exeggutor, Sandygast, Pikipek  |
 | `TIDAL_BEACH_WATER`        | Ponds in the tidal beach area.  | Staryu, Squirtle, Mantine, Totodile, Tentacool, Magikarp, Lapras, Alolan Raichu  |
 | `TIDAL_BEACH_ROCKS`        | Rock formations in the tidal beach area.  | Corsola, Squirtle, Krabby, Totodile, Shellder, Staryu, Corphish  |
 | `TIDAL_BEACH_PLATEAU`      | Tall rock formations in the tidal beach area.  | Corsola, Squirtle, Krabby, Totodile, Shellder, Staryu, Corphish, Wingull  |
@@ -26,7 +26,7 @@
 | `RUINS_INNER`              | Inside of the Desert Ruins dungeon area.  | Lunatone, Elgyem, Duskull, Sandile, Sandshrew  |
 | `RUINS_OUTER`              | Area immediately outside the of Desert Ruins dungeon area with ruined pillars.  | Sigilyph, Natu, Nosepass, Beldum, Metang, Smeargle, Solrock, Bronzor  |
 | `GRAVEYARD`                | Area that spawns near Deep Forest containing gravestones and spooky stuff.  | Gastly, Litwick, Murkrow, Drifloon, Misdreavus, Zubat, Chingling, Chimecho, Cubone, Houndour, Hoothoot, Spinarak, Absol, Duskull  |
-| `SNOW`                     | Snowy tundra near mountains and the volcano.  | Larvitar, Sneasel, Aron, Swinub, Piloswine, Jynx, Delibird, Snorunt, Riolu, Gdarumaka  |
+| `SNOW`                     | Snowy tundra near mountains and the volcano.  | Larvitar, Sneasel, Aron, Swinub, Piloswine, Jynx, Delibird, Snorunt, Riolu, Galaran Darumaka  |
 | `VOLCANO`                  | Volcano in the middle of the Mountain area.  | Slugma, Geodude, Charmander, Magmar, Torkoal, Cubone, Koffing, Diglett, Numel, Alolan Marowak  |
 | `MANSION`                  | Dungeon that spawns in a random location; themed after the Pokemon Mansion.  | Magmar, Grimer, Rattata, Koffing, Vulpix, Growlithe, Ponyta, Ditto  |
 | `RUINED_CITY`              | (v0.9 - Visuals TBD)  | (v0.9 - Spawns TBD)  |
