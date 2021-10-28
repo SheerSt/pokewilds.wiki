@@ -15,9 +15,9 @@
 | `BEACH`                    | Content Cell  |
 | `TIDAL_BEACH`              | Content Cell  |
 | `TIDAL_BEACH_WATER`        | Content Cell  |
-| `TIDAL_BEACH_WATER`        | Content Cell  |
-| `TIDAL_BEACH_WATER`        | Content Cell  |
-| `TIDAL_BEACH_WATER`        | Content Cell  |
-| `TIDAL_BEACH_WATER`        | Content Cell  |
-| `TIDAL_BEACH_WATER`        | Content Cell  |
-| `TIDAL_BEACH_WATER`        | Content Cell  |
+| `TIDAL_BEACH_ROCKS`        | Content Cell  |
+| `TIDAL_BEACH_PLATEAU`      | Content Cell  |
+| `GRAVEYARD`                | Content Cell  |
+| `SAVANNA`                  | Content Cell  |
+| `VOLCANO`                  | Content Cell  |
+| `WOODED_LAKE`              | Content Cell  |
