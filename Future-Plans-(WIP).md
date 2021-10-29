@@ -1,0 +1,52 @@
+These items are work-in-progress and subject to discussion and iteration.
+
+## Potential Refactors
+ - Consolidate 'tile is solid' checks during Pokemon movement. Many blocks like this can be moved to a method/property
+```
+if (!leftTile.isSolid && 
+    !leftTile.isLedge && 
+    !leftTile.nameUpper.contains("gate") &&
+    !leftTile.name.contains("door")) {
+    ...
+
+Tile temp = Pokemon.this.mapTiles.get(newPos);
+if (temp == null ||
+    temp.isSolid ||
+    temp.isLedge ||
+    temp.name.contains("door") || 
+    temp.nameUpper.contains("gate") ||
+    temp.nameUpper.contains("door") ||
+    game.player.position.equals(newPos)) {
+```
+ - Convert many String to Enums (example: player/pokemon direction facing, Pokemon specie, Tile name, Moves, )
+   - When loading from mod/data files can potentially use Enum.valueOf()
+ - libGDX viewport refactors (migrate to using the standard libGDX viewports rather than the current custom code)
+ - Migrate to supporting TextureAtlas 
+   - Reduces number of Texture binds. Optional, would slightly boost performance if done. Also considered to be 'best practice'.
+ - Investigative - look into the pros/cons of migrating to Tiled to handle map tiles.
+   - Based on my high-level understanding of it, it might be cumbersome for proc-gen because all generated Tiles need to be converted to Tiled's internal format.
+   - Handles some things for you, like 'terraining' (snapping tiles together) and tile layering.
+ - Ensure there are no more String.toLowerCase() due to issues where characters in other languages are removed from the String.
+   - Someone's PC was Turkish and resulted in the removal of the letter 'i' in the game's internal strings.
+   - If must use, do toLowerCase(Locale.US)
+ - Tile class constructor is has lots of hardcoding
+   - Get rid of Tile(String tileName, String nameUpper, Vector2 pos) and start requiring nameUpper in the constructor
+   - Move a lot of things to methods, like creating tile dynamic textures (example: puddle texture is dynamically drawn using a puddle texture and the tile texture that the puddle is on top of)
+ - Consolidate Route and Tile.biome (and Tile.type())
+ - There's a list of things that needs to be set whenever a player moves to a new tile; consolidate that in a method.
+ - Move adjacent-touching tile data to some data structure, like Tile.touchingDirs
+   - Ex: used by adjustTile to know which tiles should 'snap' together, like fencing. If a fence is touching other fences above and to the right, it needs to store that data). Some Tiles require diagonal directions to be stored.
+ - Could consider overhauling proc-gen (tbd)
+   - I've gotten feedback that people don't like the 'circular' biomes.
+   - Biome edges that aren't basically a straight line are an issue when music constantly switches when moving between. There's also an issue where house types get mixed up when trying to build when biomes are mixed.
+   - World sizes tend to vary by a lot with the current proc-gen.
+   - The current proc-gen is slow, noise-generation type proc-gen would likely be faster.
+   - I've gotten feedback that people would like mountains with more than one volcano.
+
+## Potential Features
+ - Mod-able biomes
+ - More mod support in general (custom Pokemon, custom biome spawns, etc)
+ - Main menu UI overhaul to support more settings like world generation settings, key mappings, etc
+ - auto-updater and versioning
+ - Support game translations by exposing the game's Strings on the pokemon-wilds github (TBD, could have a different design)
+
