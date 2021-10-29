@@ -40,7 +40,7 @@ if (temp == null ||
    - I've gotten feedback that people don't like the 'circular' biomes.
    - Biome edges that aren't basically a straight line are an issue when music constantly switches when moving between. There's also an issue where house types get mixed up when trying to build when biomes are mixed.
    - World sizes tend to vary by a lot with the current proc-gen.
-   - The current proc-gen is slow, noise-generation type proc-gen would likely be faster.
+   - The current proc-gen is slow, noise-generation type proc-gen would likely be faster (for example).
    - I've gotten feedback that people would like mountains with more than one volcano.
 
 ## Potential Features
