@@ -1,6 +1,7 @@
 These items are work-in-progress and subject to discussion and iteration.
 
 ## Potential Refactors
+ - Parse out the 's and 't sequences whenever converting strings to sprites when displaying text in the UI (apply refractors to the DisplayText class)
  - Consolidate 'tile is solid' checks during Pokemon movement. Many blocks like this can be moved to a method/property
 ```
 if (!leftTile.isSolid && 
