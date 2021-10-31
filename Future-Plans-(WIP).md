@@ -1,5 +1,11 @@
 These items are work-in-progress and subject to discussion and iteration.
 
+## TODOs
+ - Scriptify process of filling in wilds_data.asm files
+  - Make lists of all required data using in-game files (list of all flying mons, onlySwim, habitats, harvestables, etc)
+  - Loop through a list of all Pokemon (base_stats/<filenames>.asm, or pokemon/pokemon_names.asm)
+    - Look up that Pokemon's data in the above lists, and output to file.
+
 ## Potential Refactors
  - Parse out the 's and 't sequences whenever converting strings to sprites when displaying text in the UI (apply refractors to the DisplayText class)
  - Consolidate 'tile is solid' checks during Pokemon movement. Many blocks like this can be moved to a method/property
