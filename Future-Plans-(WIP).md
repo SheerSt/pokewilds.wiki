@@ -6,6 +6,29 @@ These items are work-in-progress and subject to discussion and iteration.
   - Loop through a list of all Pokemon (base_stats/<filenames>.asm, or pokemon/pokemon_names.asm)
     - Look up that Pokemon's data in the above lists, and output to file.
 
+
+## v0.8 Potential Features
+ - Rip attack animations for attacks from other generations (give Credit): https://github.com/SoupPotato/pokecrystal_SpriteBase
+   - Author said they could be used with credit.
+ - Controller support
+ - Allow 'true' fullscreen
+ - In-game options menu
+   - Support control mapping
+   - Biome options include: world size, biome rates, biome sizes, day length, night length and breeding rates.
+   - Ideally support 'standalone biome' worlds (somehow)
+
+## v0.9 Potential Features
+ - Mod-able biomes
+ - More mod support in general (custom Pokemon, custom biome spawns, etc)
+ - Main menu UI overhaul to support more settings like world generation settings, key mappings, etc
+ - auto-updater and versioning
+ - Support game translations by exposing the game's Strings on the pokemon-wilds github (TBD, could have a different design)
+ - Pokedex with editable descriptions
+ - Server-wide dex
+   - Allow host to enable/disable profanity filters
+
+## Potential Future Features
+
 ## Potential Refactors
  - Parse out the 's and 't sequences whenever converting strings to sprites when displaying text in the UI (apply refractors to the DisplayText class)
  - Consolidate 'tile is solid' checks during Pokemon movement. Many blocks like this can be moved to a method/property
@@ -49,23 +72,3 @@ if (temp == null ||
    - World sizes tend to vary by a lot with the current proc-gen.
    - The current proc-gen is slow, noise-generation type proc-gen would likely be faster (for example).
    - I've gotten feedback that people would like mountains with more than one volcano.
-
-## v0.8 Potential Features
- - Controller support
- - Allow 'true' fullscreen
- - In-game options menu
-   - Support control mapping
-   - Biome options include: world size, biome rates, biome sizes, day length, night length and breeding rates.
-   - Ideally support 'standalone biome' worlds (somehow)
-
-## v0.9 Potential Features
- - Mod-able biomes
- - More mod support in general (custom Pokemon, custom biome spawns, etc)
- - Main menu UI overhaul to support more settings like world generation settings, key mappings, etc
- - auto-updater and versioning
- - Support game translations by exposing the game's Strings on the pokemon-wilds github (TBD, could have a different design)
- - Pokedex with editable descriptions
- - Server-wide dex
-   - Allow host to enable/disable profanity filters
-
-## Potential Future Features
