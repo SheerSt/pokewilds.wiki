@@ -11,6 +11,7 @@ These items are work-in-progress and subject to discussion and iteration.
  - Rip attack animations for attacks from other generations (give Credit): https://github.com/SoupPotato/pokecrystal_SpriteBase
    - Author said they could be used with credit.
  - Controller support
+   - Ideally an in-game way to select letters when entering text (probably imitate gsc's method)
  - Allow 'true' fullscreen
  - In-game options menu
    - Support control mapping
