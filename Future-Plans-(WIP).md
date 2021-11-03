@@ -8,6 +8,7 @@ These items are work-in-progress and subject to discussion and iteration.
 
 
 ## v0.8 Potential Features
+ - Ability to add new Pokemon and set biome spawns (in order to support the betas mod, for example)
  - Per-world settings for shiny odds (set at the beginning when map is generated)
    - Requires new UI to expose more game settings.
  - Rip attack animations for attacks from other generations (give Credit): https://github.com/SoupPotato/pokecrystal_SpriteBase
