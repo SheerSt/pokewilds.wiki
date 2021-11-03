@@ -1,10 +1,8 @@
 These items are work-in-progress and subject to discussion and iteration.
 
 ## TODOs
-- Scriptify process of filling in wilds_data.asm files
-  - Make lists of all required data using in-game files (list of all flying mons, onlySwim, habitats, harvestables, etc)
-  - Loop through a list of all Pokemon (base_stats/<filenames>.asm, or pokemon/pokemon_names.asm)
-    - Look up that Pokemon's data in the above lists, and output to file.
+- Implement Pokemon forms
+  - Indeedee 'forms' and Rotom forms currently can't be implemented (people have made sprites for them)
 
 
 ## v0.8 Potential Features
