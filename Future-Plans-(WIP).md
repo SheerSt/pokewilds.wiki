@@ -3,6 +3,11 @@ These items are work-in-progress and subject to discussion and iteration.
 ## TODOs
 - Implement Pokemon forms
   - Indeedee 'forms' and Rotom forms currently can't be implemented (people have made sprites for them)
+- Change night music so that the 'chill' tracks play when near light sources
+  - There's only 2 chill tracks atm so just use those for every biome, for now.
+  - Tracks should cycle normally when near light.
+  - Play the regular night them when not close to a light source (likely have to fade between the two)
+  - Use player.isNearCampfire to determine when close to a light source
 
 
 ## v0.8 Potential Features
