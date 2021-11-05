@@ -1,6 +1,8 @@
 These items are work-in-progress and subject to discussion and iteration.
 
 ## TODOs
+- Better song loop points
+  - There is occasionally a noticeable gap in songs with 'loop points' (ex: wild battle music). This SO post says that they have a way to do seamless loop points that also works on the android platform (and includes example code): https://stackoverflow.com/questions/29311088/libgdx-android-how-to-loop-background-music-without-the-dreaded-gap
 - Implement Pokemon forms
   - Indeedee 'forms' and Rotom forms currently can't be implemented (people have made sprites for them)
 - Change night music so that the 'chill' tracks play when near light sources
