@@ -39,6 +39,9 @@ These items are work-in-progress and subject to discussion and iteration.
 ## Potential Future Features
 
 ## Potential Refactors
+ - Refactor player.movingSprites etc so that it just uses TextureRegions
+   - Compatible with texture packing that way, less memory, easier and cleaner code.
+ - Use libgdx GridPoint2 for any grid-based stuff instead of Vector2 (GridPoint2 has better hash table performance according to libgdx discord members)
  - Parse out the 's and 't sequences whenever converting strings to sprites when displaying text in the UI (apply refractors to the DisplayText class)
  - Consolidate 'tile is solid' checks during Pokemon movement. Many blocks like this can be moved to a method/property
 ```
