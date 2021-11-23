@@ -13,6 +13,8 @@
 
 ## Notes
 
+gdx-websockets works for client-side websockets only. People on the libgdx discord recommended java-websocket for the server side code (should be desktop-compatible). My impression is that doing websockets this way is common for libgdx games.
+
 We will need to migrate away from using Kryo for save file data in order to support html5. It's not compatible with gwt according to members of the libgdx discord.
   - One idea could be to make save files json-based, using gdx-websockets built-in json serialization in order to serialize classes (from what I've seen, it can serialize/deserialize any class).
   - Imo we should leave the Kryo code intact on the desktop build of the game as it can be used to load old save files. That way in order to convert save files, players can load the save file and re-save the file (new save file will be in the json/whatever format)
