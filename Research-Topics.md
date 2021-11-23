@@ -1,4 +1,4 @@
-### Migrating from Kryonet to Websockets in order to support HTML5
+# Migrating from Kryonet to Websockets in order to support HTML5
 
 ## References
  - gdx-websockets: https://github.com/MrStahlfelge/gdx-websockets
