@@ -25,6 +25,7 @@ These items are work-in-progress and subject to discussion and iteration.
    - Support control mapping
    - Biome options include: world size, biome rates, biome sizes, day length, night length and breeding rates.
    - Ideally support 'standalone biome' worlds (somehow)
+ - Longer sunrise/sunset time periods
 
 ## v0.9 Potential Features
  - Mod-able biomes
