@@ -12,11 +12,9 @@ These items are work-in-progress and subject to discussion and iteration.
   - Use player.isNearCampfire to determine when close to a light source
 
 
-## v0.8 Potential Features
+## v0.8.4 (Potential) Features
  - More mod support
    - Ability to add new Pokemon and set biome spawns (in order to support the betas mod, for example)
-   - Per-world settings for shiny odds (set at the beginning when map is generated)
-     - Requires new UI to expose more game settings.
    - Moddable build options
    - Moddable ghost spawn timer
  - Rip attack animations for attacks from other generations (give Credit): https://github.com/SoupPotato/pokecrystal_SpriteBase
@@ -27,7 +25,9 @@ These items are work-in-progress and subject to discussion and iteration.
  - In-game options menu
    - Support control mapping
    - Biome options include: world size, biome rates, biome sizes, day length, night length and breeding rates.
-   - Ideally support 'standalone biome' worlds (somehow)
+   - Ideally support 'standalone biome' worlds (somehow) (is this a v0.9 thing?)
+   - Per-world settings for shiny odds (set at the beginning when map is generated)
+     - Requires new UI to expose more game settings.
  - Longer sunrise/sunset time periods
 
 ## v0.9 Potential Features
