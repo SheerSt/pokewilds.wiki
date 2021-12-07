@@ -17,7 +17,7 @@ These items are work-in-progress and subject to discussion and iteration.
    - Ability to add new Pokemon and set biome spawns (in order to support the betas mod, for example)
    - Moddable build options
    - Moddable ghost spawn timer
- - Rip attack animations for attacks from other generations (give Credit): https://github.com/SoupPotato/pokecrystal_SpriteBase
+ - Rip attack animations for attacks from other generations (give Credit): https://github.com/TwitchPlaysPokemon/chattycrystal/blob/master/data/moves/names.asm
    - Author said they could be used with credit.
  - Controller support
    - Ideally an in-game way to select letters when entering text (probably imitate gsc's method)
