@@ -24,3 +24,33 @@ The gdx-websockets json serializer looks like it could be used to initialize Act
   - Ex serialized json string: {class:"com.pkmngen.game.Network$Login",playerId:"",color:{r:0.972549,g:0.21960784,b:0.03137255,a:1}}
   - Ex deserialized instance: class com.pkmngen.game.Network$Login
 
+
+
+# Tiled features
+
+## Notes
+ - The terrain tilesets are hard to set up, took about 30 minutes to do one. Probably could be lowered to ~15 minutes start to finish with practice.
+ - The terrain doesn't look right in tiled (aligns to center of grid).
+ - Terrains with transparent area seem possible - https://github.com/mapeditor/tiled/issues/1111
+   - Requires defining a separate tile layer for the terrain (slight efficiency loss, currently no extra layers are required in Wilds)
+ - Tiles treating another tile as the 'same terrain'
+   - ex: all house types need to 'snap' together in Wilds
+   - Probably possible by 'overloading' a single terrain pattern with multiple values
+ - It seems like Tiled doesn't handle texture atlasing for you (would still need to do)
+ - The libgdx tiled code on github is pretty simple, may adapt things from that: https://github.com/libgdx/libgdx/tree/master/gdx/src/com/badlogic/gdx/maps/tiled
+ - tiled tsx (tileset) loading - https://github.com/libgdx/libgdx/blob/master/gdx/src/com/badlogic/gdx/maps/tiled/BaseTmxMapLoader.java#L555
+   - terrain info is loaded from tsx tilesets. I don't see any code to help terrain cells with other cells, likely has to be done outside the game. Code for doing this would have to be written from scratch.
+
+## Potential Refactors
+ - Not convinced that cost/benefit of migrating to Tiled is worth it atm.
+   - tsx xml data also isn't very pretty.
+ - Use SpriteCache for tiles and base off of Tiled's implementation in libgdx: https://github.com/libgdx/libgdx/blob/305be140b7fd6087b92b6ded24564454a1c11f68/gdx/src/com/badlogic/gdx/maps/tiled/renderers/OrthoCachedTiledMapRenderer.java
+    - SpriteCache should yield better performance.
+    - Use spriteCache.setColor(batch_color) for coloring.
+ - Handle Tile properties in Wilds similar to Tiled (ex: <tile-name>.properties)
+   - Makes code cleaner and supports tile mods.
+   - Properties like isWater, isSolid, ledgeDir, etc.
+ - Move terraining info to metadata somehow (ex: <tile-name>.autotile)
+   - Could be a png file which masks terrain info similar to Tiled
+   - Could potentially just make assumptions of terrain info based in Tile sheet size.
+   - Could potentially support multiple terraining types via a property. ex: terrain=house, terrain=fence, etc
