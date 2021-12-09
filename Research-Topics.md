@@ -54,3 +54,34 @@ The gdx-websockets json serializer looks like it could be used to initialize Act
    - Could be a png file which masks terrain info similar to Tiled
    - Could potentially just make assumptions of terrain info based in Tile sheet size.
    - Could potentially support multiple terraining types via a property. ex: terrain=house, terrain=fence, etc
+
+
+# Using SpriteCache to potentially get better performance
+
+## Notes
+
+Branch: SheerSt-spritecache
+
+- FPS counter added for testing. Testing conditions:
+  - unthrottled fps
+  - game scale = 1 (max zoom out)
+  - spritecache size 8191 * 2
+
+- Toggling caching on/off on small test map:
+  - fps with caching on: ~60
+  - fps with caching off: ~40
+  - Large performance increase on this map.
+
+- Toggling caching on/off on 'real' test map (default.sav):
+  - fps with caching on: ~24
+  - fps with caching off: ~20
+  - Tiny performance increase. There are lots of Pokemon and eggs on this
+   map, majority of time likely spent there.
+
+
+## Potential Todos:
+  - Anytime a tile is modified, game.map.cached needs to be set false in
+   order to update the cache (if keeping the spritecache changes).
+  - In order to address the 'lots of pokemon/eggs' performance issue, could implement
+   load-balanced Actions for Pokemon/eggs.
+    - Game only visits each Action every N frames ?
