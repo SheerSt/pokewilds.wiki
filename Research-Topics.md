@@ -60,7 +60,7 @@ The gdx-websockets json serializer looks like it could be used to initialize Act
 
 ## Notes
 
-Branch: SheerSt-spritecache
+Branch: SheerSt-spritecache (branched from feat-debugmenu, feat-debugmenu branched from master)
 
 - FPS counter added for testing. Testing conditions:
   - unthrottled fps
