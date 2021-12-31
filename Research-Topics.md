@@ -2,16 +2,16 @@
 
 ## References
  - https://spaio.github.io/libgdx-wiki-on-pages/wiki/internationalization-and-localization
-  - Standard practice is to use the bundle / properties file approach. Examples in linked page.
+   - Standard practice is to use the bundle / properties file approach. Examples in linked page.
 
 ## Notes
 
  - Will need to support additional characters in text_sheet1_transparent.png
-  - Just have contributors add special characters, and add lines to Game.initCharToSprite() etc.
+   - Just have contributors add special characters, and add lines to Game.initCharToSprite() etc.
  - I added the method Game.getLocalizedString(). Currently it's used by FieldMove.java (support needs to be added for other enums.)
  - Hard-coded text Strings will need to be replaced with Strings.STRING1, Strings.STRING2 etc (util/Strings.java).
-  - Adding this support is a large task. There are 479 instances of `new DisplayText(`, many of them will require hand-crafting the localization string. 
-  - I did some napkin math and it might take around 6 cumulative hours just to fix up DisplayText.
+   - Adding this support is a large task. There are 479 instances of `new DisplayText(`, many of them will require hand-crafting the localization string. 
+   - I did some napkin math and it might take around 6 cumulative hours just to fix up DisplayText.
  - Contributors would just need to add files like i18n/menuitem_fr.properties (french translation).
 
 # Migrating from Kryonet to Websockets in order to support HTML5
