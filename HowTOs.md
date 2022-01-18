@@ -15,6 +15,7 @@
  - Click on Java->Installed JREs. Click Add and find the 1.8.0-181 jdk that you patched with DCEVM earlier.
  - Expand Installed JREs and click on Execution Environments. Click JavaSE-1.8, and select the DCEVM-patched jdk.
  - Add these to the VM arguments in your Desktop run configuration: `-XXaltjvm=dcevm -javaagent:c:\<path-to-hotswap-agent>\hotswap-agent-1.4.1.jar`
+ - After the project has had a chance to build, execute the desktop run configuration in debug mode.
 
 ## References
  - http://hotswapagent.org/mydoc_quickstart.html
