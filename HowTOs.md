@@ -4,7 +4,7 @@
 
  - Download the jdk for java 8 update 181 if you don't already have it (and install it): https://www.oracle.com/java/technologies/javase/javase8-archive-downloads.html
  - Download DCEVM for java 8 update 181: https://github.com/dcevm/dcevm/releases/tag/light-jdk8u181%2B2
- - Download the latest hotswap-agent-<version>.jar: https://github.com/HotswapProjects/HotswapAgent/releases/latest
+ - Download the latest hotswap-agent-`<version>`.jar: https://github.com/HotswapProjects/HotswapAgent/releases/latest
  - Run `DCEVM-8u181-installer-build2.jar` as Administrator.
    - If the JDK directory isn't in the list automatically, locate it using `Add Installation Directory...`
    - Select java installation directory for jdk 1.8.0-181 press “Install DCEVM as altjvm” button.
