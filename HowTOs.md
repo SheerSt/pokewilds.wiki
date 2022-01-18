@@ -16,6 +16,6 @@
  - Expand Installed JREs and click on Execution Environments. Click JavaSE-1.8, and select the DCEVM-patched jdk.
  - Add these to the VM arguments in your Desktop run configuration: `-XXaltjvm=dcevm -javaagent:c:\<path-to-hotswap-agent>\hotswap-agent-1.4.1.jar`
 
-## References:
+## References
  - http://hotswapagent.org/mydoc_quickstart.html
  - http://hotswapagent.org/mydoc_setup_eclipse.html
