@@ -1,3 +1,47 @@
+
+# Network Code Notes
+
+## General networking-code goals and approach
+ - Avoid branching logic for separate client/server code.
+ - Client/server code should use the same code paths when possible.
+   - Avoids maintain and debug two separate methods
+   - Avoids visual clutter in the code.
+ - I originally had lots of branching logic in v0.1 of the game. It became too burdensome to maintain and visually cluttered.
+
+## "State mirroring" networking approach
+Example: Player presses arrow key to move the player. Client sends server the state of that player's PlayerStanding Action to the server. Server syncs that PlayerStanding Action, which checks collision, wild encounters, etc. ie, client isn't able to move through walls or avoid wild encounter checks.
+
+Whenever the state of an Action changes, the field values necessary for the state change are sent to the server. Results in Actions being synced between the client and server. The client has to tell the server when a state sync should occur.
+
+Pros
+   - Can see what's happening visually on the server
+   - Logically-similar code remains coupled
+   - Ensures operations happen while in a legal state
+
+Cons
+   - More code being run on server
+   - Requires writing more code
+   - Server can get into un-recoverable desync states more often
+
+## "Synced Method" networking approach
+Example: Client navigates through menus in battle, and eventually decides their turn action. Only the turn action is sent to the server (and not the various menu state-changes in between)
+
+Client executes a method locally, and also sends the method arguments to the server. Useful in menus where state-mirroring would result in lots of network traffic, excess code, and potentially lead to state desync issues.
+
+When using this approach, the game has to keep track of what client actions are legal or not given the current game state. For example, client should not be able to use an item to heal a pokemon in the middle of a battle's turn (can happen easily if care isn't taken).
+
+Pros
+   - Less code being run on server
+   - State desync is less of an issue
+   - Avoids converting some static fields to non-static
+
+Cons
+   - Can't see what's happening visually on the server
+   - Code decoupled.
+   - More code / mental energy required to check that operation was done in a legal state.
+   - Requires many code changes. Errors inevitably introduced, lots of debugging.
+
+
 # Adding localization support (ie allowing contributors to add translations of game text)
 
 ## References
