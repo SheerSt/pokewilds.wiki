@@ -15,7 +15,7 @@
  - Contributors would just need to add files like i18n/menuitem_fr.properties (french translation).
 
 # Migrating from Kryonet to Websockets in order to support HTML5
-
+## NOTE - this is finished now.
 ## References
  - gdx-websockets: https://github.com/MrStahlfelge/gdx-websockets
    - GWT/html5 compatible.
