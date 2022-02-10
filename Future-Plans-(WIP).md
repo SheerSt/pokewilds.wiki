@@ -53,10 +53,10 @@ These items are work-in-progress and subject to discussion and iteration.
  - New content!
    - The abandoned city biome and the fairy forest biome.
    - New legendary event(s) tied to Gen II.
-   - Project Regions, a side mode where players can play in the vanilla Gen I-V regions. Available for multiplayer.
+   - Project Regions, a side mode where players can play in the vanilla Gens I-V regions. Available for multiplayer.
 
  - Miscellaneous additions!
-   - World generation options: dawn, day, night, and dusk length, shiny rate, biomes to generate.
+   - World generation options: dawn, day, night, and dusk length, shiny odds, biome rates, biome sizes, breeding rate, creative mode toggle, harvest timer, ghost timer.
    - Initial menu overhaul to support more settings such as the world generation options and key mappings.
    - Auto-updater and versioning.
    - Support for community game translations by exposing the game's strings.
