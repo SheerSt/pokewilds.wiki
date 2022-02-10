@@ -32,14 +32,34 @@ These items are work-in-progress and subject to discussion and iteration.
  - Longer sunrise/sunset time periods
 
 ## v0.9 Potential Features
- - Mod-able biomes
- - More mod support in general (custom Pokemon, custom biome spawns, etc)
- - Main menu UI overhaul to support more settings like world generation settings, key mappings, etc
- - auto-updater and versioning
- - Support game translations by exposing the game's Strings on the pokemon-wilds github (TBD, could have a different design)
- - Pokedex with editable descriptions
- - Server-wide dex
-   - Allow host to enable/disable profanity filters
+
+ - The Pokédex!
+   - Starts empty and the player slowly fills it up with newly discovered information.
+   - Displays base stats, height, weight, home biomes, learnset, field moves, droppable items, and evolution method.
+   - Players will be able to choose between the default Pokédex, or a custom Pokédex, in which they can write dex entries.
+
+ - Support for multiplayer!
+   - Players will be able to host and join worlds hosted by others.
+   - Server options include toggleable PvP, safezones, profanity filters, custom dex entries, and text chat.
+   - Official server will be hosted by the developers, but anyone can host.
+   - Players can be kicked and blacklisted, server-wise, and blocked, client-wise.
+   - Multiplayer features include factions, trading, battling other players, and building settlements/cities/towns.
+   - Option for default Pokédex, server-wide custom Pokédex, or faction-wide custom Pokédex.
+
+ - The modding framework!
+   - Players will be able to add fully custom Pokémon, instead of just replacing existing ones.
+   - Moddable biomes with encounter tables and tileset.
+
+ - New content!
+   - The abandoned city biome and the fairy forest biome.
+   - New legendary event(s) tied to Gen II.
+   - Project Regions, a side mode where players can play in the vanilla Gen I-V regions. Available for multiplayer.
+
+ - Miscellaneous additions!
+   - World generation options: dawn, day, night, and dusk length, shiny rate, biomes to generate.
+   - Initial menu overhaul to support more settings such as the world generation options and key mappings.
+   - Auto-updater and versioning.
+   - Support for community game translations by exposing the game's strings.
 
 ## Potential Future Features
 
