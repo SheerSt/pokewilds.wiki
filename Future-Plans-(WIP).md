@@ -14,22 +14,18 @@ These items are work-in-progress and subject to discussion and iteration.
 
 
 ## v0.8.4 (Potential) Features
- - More mod support
-   - Ability to add new Pokemon and set biome spawns (in order to support the betas mod, for example)
-   - Moddable build options
-   - Moddable ghost spawn timer
- - Rip attack animations for attacks from other generations (give Credit): https://github.com/TwitchPlaysPokemon/chattycrystal/blob/master/data/moves/names.asm
-   - Author said they could be used with credit.
- - Controller support
-   - Ideally an in-game way to select letters when entering text (probably imitate gsc's method)
- - Allow 'true' fullscreen
- - In-game options menu
-   - Support control mapping
-   - Biome options include: world size, biome rates, biome sizes, day length, night length and breeding rates.
-   - Ideally support 'standalone biome' worlds (somehow) (is this a v0.9 thing?)
-   - Per-world settings for shiny odds (set at the beginning when map is generated)
-     - Requires new UI to expose more game settings.
- - Longer sunrise/sunset time periods
+
+ - New move animations for Gen III+ moves.
+   - Author said they could be used _with credit_.
+   - Link: https://github.com/TwitchPlaysPokemon/chattycrystal/blob/master.
+
+ - Game quality-of-life improvements.
+   - Controller support, with way to select letters when entering text.
+   - True fullscreen display.
+
+ - Miscellaneous additions:
+   - Dawn and dusk become actual period of the day, instead of transitions.
+   - Players can set the spawn timer for the ghost, including disabling the ghost completely.
 
 ## v0.9.0 (Potential) Features
 
@@ -39,7 +35,7 @@ These items are work-in-progress and subject to discussion and iteration.
 
  - `E` **The Pokédex!**
    - Starts empty and the player slowly fills it up with newly discovered information.
-   - Displays base stats, height, weight, home biomes, learnset, field moves, droppable items, and evolution method.
+   - Displays base stats, height, weight, home biomes, learnset, egg group, field moves, droppable items, and evolution method.
    - Players will be able to choose between the default Pokédex, or a custom Pokédex, in which they can write dex entries.
 
  - `E` **Support for multiplayer!**
@@ -55,7 +51,7 @@ These items are work-in-progress and subject to discussion and iteration.
    - Moddable biomes with encounter tables and tileset.
 
  - `E` **New content!**
-   - The abandoned city biome and the fairy forest biome.
+   - The abandoned city biome and the feyland biome.
    - New legendary event(s) tied to Gen II.
    - `F` Project Regions, a side mode where players can play in the vanilla Gens I-V regions. Available for multiplayer.
 
