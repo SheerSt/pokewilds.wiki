@@ -33,33 +33,37 @@ These items are work-in-progress and subject to discussion and iteration.
 
 ## v0.9 Potential Features
 
- - The Pokédex!
+ **E:** Essential to be in 0.9.0.
+ **F:** Can be in a future version (0.9.x).
+ **N:** Nice to have, but no promises.
+
+ - **E:** The Pokédex!
    - Starts empty and the player slowly fills it up with newly discovered information.
    - Displays base stats, height, weight, home biomes, learnset, field moves, droppable items, and evolution method.
    - Players will be able to choose between the default Pokédex, or a custom Pokédex, in which they can write dex entries.
 
- - Support for multiplayer!
+ - **E:** Support for multiplayer!
    - Players will be able to host and join worlds hosted by others.
    - Server options include toggleable PvP, safezones, profanity filters, custom dex entries, and text chat.
-   - Official server will be hosted by the developers, but anyone can host.
+   - **N:** Official server will be hosted by the developers, but anyone can host.
    - Players can be kicked and blacklisted, server-wise, and blocked, client-wise.
    - Multiplayer features include factions, trading, battling other players, and building settlements/cities/towns.
    - Option for default Pokédex, server-wide custom Pokédex, or faction-wide custom Pokédex.
 
- - The modding framework!
+ - **F:** The modding framework!
    - Players will be able to add fully custom Pokémon, instead of just replacing existing ones.
    - Moddable biomes with encounter tables and tileset.
 
- - New content!
+ - **E:** New content!
    - The abandoned city biome and the fairy forest biome.
    - New legendary event(s) tied to Gen II.
-   - Project Regions, a side mode where players can play in the vanilla Gens I-V regions. Available for multiplayer.
+   - **F:** Project Regions, a side mode where players can play in the vanilla Gens I-V regions. Available for multiplayer.
 
- - Miscellaneous additions!
+ - **F:** Miscellaneous additions!
    - World generation options: dawn, day, night, and dusk length, shiny odds, biome rates, biome sizes, breeding rate, creative mode toggle, harvest timer, ghost timer.
    - Initial menu overhaul to support more settings such as the world generation options and key mappings.
    - Auto-updater and versioning.
-   - Support for community game translations by exposing the game's strings.
+   - **E:** Support for community game translations by exposing the game's strings.
 
 ## Potential Future Features
 
