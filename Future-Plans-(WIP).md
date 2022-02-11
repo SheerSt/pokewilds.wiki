@@ -1,16 +1,26 @@
 These items are work-in-progress and subject to discussion and iteration.
 
-## TODOs
-- Better song loop points
-  - There is occasionally a noticeable gap in songs with 'loop points' (ex: wild battle music). This SO post says that they have a way to do seamless loop points that also works on the android platform (and includes example code): https://stackoverflow.com/questions/29311088/libgdx-android-how-to-loop-background-music-without-the-dreaded-gap
-  - **Note - The migration to Lwjgl3 (already finished) may have fixed this. If there isn't a noticeable gap anymore, don't worry about this.**
-- Implement Pokemon forms
-  - Indeedee 'forms' and Rotom forms currently can't be implemented (people have made sprites for them)
-- Change night music so that the 'chill' tracks play when near light sources
-  - There's only 2 chill tracks atm so just use those for every biome, for now.
-  - Tracks should cycle normally when near light.
-  - Play the regular night them when not close to a light source (likely have to fade between the two)
-  - Use player.isNearCampfire to determine when close to a light source
+## General TODOs
+
+ - Better looping points for music tracks.
+   - The migration to LWJGL 3 may have fixed this. Testing is needed for Android and HTML5.
+   - There is occasionally a noticeable gap in tracks with looping points (e.g., the wild battle theme).
+   - This SO post says that there's a way to have seamless looping that also works on Android (code attached): https://stackoverflow.com/questions/29311088/libgdx-android-how-to-loop-background-music-without-the-dreaded-gap.
+
+ - Change night music so that the calmer tracks play when near light sources.
+   - Further testing and debugging is needed.
+
+ - Change legendary music track not to be a modern remix.
+
+ - Add warping across islands.
+
+ - Food recipes.
+
+ - Add progression and lore quests.
+
+ - Easier switching between field move users.
+
+ - Flying Pokémon should fly after you.
 
 
 ## v0.8.4 (Potential) Features
