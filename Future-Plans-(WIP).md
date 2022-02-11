@@ -1,6 +1,6 @@
 These items are work-in-progress and subject to discussion and iteration.
 
-## General TODOs
+## General To-Dos
 
  - Better looping points for music tracks.
    - The migration to LWJGL 3 may have fixed this. Testing is needed for Android and HTML5.
