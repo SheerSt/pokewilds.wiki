@@ -63,6 +63,7 @@ These items are work-in-progress and subject to discussion and iteration.
    - World generation options: dawn, day, night, and dusk length, shiny odds, biome rates, biome sizes, breeding rate, creative mode toggle, harvest timer, ghost timer.
    - Initial menu overhaul to support more settings such as the world generation options and key mappings.
    - Auto-updater and versioning.
+   - `E` Flocks of flying Pokémon now fly around the map.
    - `E` Support for community game translations by exposing the game's strings.
 
 ## Potential Future Features
