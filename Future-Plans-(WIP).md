@@ -46,7 +46,7 @@ These items are work-in-progress and subject to discussion and iteration.
    - Moddable biomes with encounter tables and tileset.
 
  - `E` **New content!**
-   - New biomes: abandoned city, feyland, forever autumn, `N` swamp, and haunt.
+   - New biomes: ruined city, feyland, forever autumn, `N` swamp, and `N` haunt.
    - New legendary event(s) tied to Gen II.
    - `F` Project Regions, a side mode where players can play in the vanilla Gens I-V regions. Available for multiplayer.
 
