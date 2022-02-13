@@ -22,7 +22,7 @@ These items are work-in-progress and subject to discussion and iteration.
 
  - Flying Pokémon should fly after you.
 
-## v0.9.0 (Potential) Features
+## v0.9.0 Planned Features
 
  _`E` Essential to be in 0.9.0.<br>_
  _`F` Can be in a future version (0.9.x).<br>_
