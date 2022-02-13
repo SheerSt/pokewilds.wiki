@@ -50,11 +50,11 @@ These items are work-in-progress and subject to discussion and iteration.
    - New legendary event(s) tied to Gen II.
    - `F` Project Regions, a side mode where players can play in the vanilla Gens I-V regions. Available for multiplayer.
 
- - `E` New move animations for Gen III+ moves.
+ - `E` **New move animations for Gen III+ moves!**
    - Author said they could be used _with credit_.
    - Link: https://github.com/TwitchPlaysPokemon/chattycrystal/blob/master.
 
- - `E` Game quality-of-life improvements!
+ - `E` **Game quality-of-life improvements!**
    - Controller support, with way to select letters when entering text.
    - True fullscreen display.
 
