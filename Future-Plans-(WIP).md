@@ -22,22 +22,7 @@ These items are work-in-progress and subject to discussion and iteration.
 
  - Flying Pokémon should fly after you.
 
-
-## v0.8.4 (Potential) Features
-
- - New move animations for Gen III+ moves.
-   - Author said they could be used _with credit_.
-   - Link: https://github.com/TwitchPlaysPokemon/chattycrystal/blob/master.
-
- - Game quality-of-life improvements.
-   - Controller support, with way to select letters when entering text.
-   - True fullscreen display.
-
- - Miscellaneous additions:
-   - Dawn and dusk become actual period of the day, instead of transitions.
-   - Players can set the spawn timer for the ghost, including disabling the ghost completely.
-
-## v0.9.0 (Potential) Features
+## v0.9.0 Planned Features
 
  _`E` Essential to be in 0.9.0.<br>_
  _`F` Can be in a future version (0.9.x).<br>_
@@ -65,7 +50,16 @@ These items are work-in-progress and subject to discussion and iteration.
    - New legendary event(s) tied to Gen II.
    - `F` Project Regions, a side mode where players can play in the vanilla Gens I-V regions. Available for multiplayer.
 
+ - `E` New move animations for Gen III+ moves.
+   - Author said they could be used _with credit_.
+   - Link: https://github.com/TwitchPlaysPokemon/chattycrystal/blob/master.
+
+ - `E` Game quality-of-life improvements!
+   - Controller support, with way to select letters when entering text.
+   - True fullscreen display.
+
  - `F` **Miscellaneous additions!**
+   - `E` Dawn and dusk become actual period of the day, instead of transitions.
    - World generation options: dawn, day, night, and dusk length, shiny odds, biome rates, biome sizes, breeding rate, creative mode toggle, harvest timer, ghost timer.
    - Initial menu overhaul to support more settings such as the world generation options and key mappings.
    - Auto-updater and versioning.
