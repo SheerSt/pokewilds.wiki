@@ -47,7 +47,7 @@ These items are work-in-progress and subject to discussion and iteration.
 
  - `E` **New content!**
    - New biomes: ruined city, feyland, forever autumn, `N` swamp, and `N` haunt.
-   - New legendary event(s) tied to Gen II.
+   - New legendary events tied to Gen II.
    - `F` Project Regions, a side mode where players can play in the vanilla Gens I-V regions. Available for multiplayer.
 
  - `E` **New move animations for Gen III+ moves!**
