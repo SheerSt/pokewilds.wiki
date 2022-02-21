@@ -71,12 +71,14 @@ These items are work-in-progress and subject to discussion and iteration.
 ## Potential Future Features & Ideas
 
  - Angry Pokémon won't attack the player while they're using Charm nearby.
- - Implement automation into farming. E.g., Pokémon that serve has caretakers, gathering items from other Pokémon.
+ - Implement automation into farming. E.g., Pokémon that serve as caretakers, gathering items from other Pokémon.
  - Allow for following Pokémon while using another Pokémon for field moves. Order: Field Mon -> Player -> Follower Mon.
  - Random events, e.g., Wailord washing up on a beach.
  - Ghost towns in the desert biome.
  - Ability to transport water and lava without having to use Dig; e.g., a bucket.
  - Terrain tiles should be more renewable (either by crafting or dropped by Pokémon).
+ - Primarina encounters: they're in a tiny landmass (1x1 or 2x2) in the middle of the ocean, and pretend to be friendly. Once the player interacts with them, they attack.
+ - Meteor shower event that increases shiny odds temporarily.
 
 ## Potential Refactors
  - Refactor player.movingSprites etc so that it just uses TextureRegions
