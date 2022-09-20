@@ -1,5 +1,9 @@
 # Getting code hotswap working
 
+## Update 9/20/22
+ - Using JDK 8 like below no longer works for me.
+ - I was able to get it working using JDK 17 using the instructions here - http://hotswapagent.org/mydoc_quickstart-jdk17.html
+
 ## (Any IDE)
 
  - Download the jdk for java 8 update 181 if you don't already have it (and install it): https://www.oracle.com/java/technologies/javase/javase8-archive-downloads.html
@@ -20,3 +24,4 @@
 ## References
  - http://hotswapagent.org/mydoc_quickstart.html
  - http://hotswapagent.org/mydoc_setup_eclipse.html
+ - http://hotswapagent.org/mydoc_quickstart-jdk17.html
